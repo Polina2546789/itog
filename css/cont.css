@@ -1,0 +1,182 @@
+  body{
+    min-height: 100vh;
+    background-color: rgba(190, 190, 190);
+}
+
+@font-face {
+    font-family: 'Romaben';
+    src: url(../font/Steinbeck-Regular.ttf);
+}
+
+@font-face {
+    font-family: 'Reminder';
+    src: url(../font/Steinbeck-Regular.ttf);
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    flex:1 0 auto;
+}
+
+header{
+    display:flex;
+    justify-content: space-around;
+}
+
+.logo{
+    background: url("../img/logo.webp");
+    background-size: cover;
+    border-radius: 10px;
+    height: auto;
+    width: 20%;
+    aspect-ratio: 2/1;
+    flex-grow: 0;
+    box-shadow: inset 2px 2px 5px #464f8d, 1px 1px 5px rgba(203, 205, 244);
+}
+
+.nav{
+    display:flex;
+    justify-content: right;
+    align-items: center;
+    color: rgba(203, 205, 244);
+    flex-grow: 1;
+}
+
+.nav-item{
+    box-sizing: border-box;
+    padding: 10px;
+    font-family: 'Reminder';
+    cursor: pointer;
+    margin-left: 50px;
+    font-weight: 100;
+}
+
+.bg-line{
+    background: url("../img/задник.webp") no-repeat transparent;
+    background-size: cover;
+    aspect-ratio: 3/1;
+    width: 100%;
+    height: 250px;
+    margin: 25px 0;
+}
+.head{
+    text-align: center;
+    font-family: 'Reminder';
+    font-weight: 100;
+    font-size: calc(0.5rem + 5vw);
+    letter-spacing: 2rem;
+    color: #464f8d; 
+    text-shadow: 10px 5px 5px rgb(203, 205, 244);
+}
+
+.line{
+    display: flex;
+    margin: 25px auto;
+    width: 80vw;
+}
+.line1{
+    display: flex;
+    margin: 25px auto;
+    width: 80vw;
+}
+.img1{
+    object-fit: scale-down;
+    flex: 1 1 50%;
+}
+.text1{
+    color: #464f8d;
+    font-size: calc(0.5rem + 1vw);
+    font-family: 'Reminder';
+    margin: 0px 10px 10px 20px;
+    flex: 1 1 50%;
+}
+.img2{
+    object-fit: scale-down;
+    flex: 1 1 50%;
+}
+
+.text{
+    color: #464f8d;
+    font-size: calc(1.5rem + 1vw);
+    font-family: 'Reminder';
+    margin: 0px 10px 10px 20px;
+    flex: 1 1 50%;
+}
+
+.img2 img, .img1 img{
+    width: 100%;
+    height: auto;
+}
+
+.footer{
+    color: #464f8d;
+    display: flex;
+    width: 100%;
+    background-color: rgb(203, 205, 244);
+}
+
+.footer-nav{
+    display: flex;
+    justify-content: space-around;
+    flex-grow: 1;
+    flex-wrap: wrap;
+    font-family: 'Reminder';
+}
+
+.icons{
+    display: flex;
+    width: 30vw;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.footer-nav-item{
+    font-size: calc(0.2rem + 1vw);
+}
+
+.nav-item:hover{
+    text-shadow: 5px 5px 10px #464f8d, 1px 1px 1px rgb(203, 205, 244);
+}
+  
+  /* Стиль входных данных */
+  input[type=text], select, textarea {
+	width: 100%;
+	padding: 12px;
+	border: 1px solid #464f8d;
+	margin-top: 6px;
+	margin-bottom: 16px;
+	resize: vertical;
+  }
+  
+  input[type=submit] {
+	background-color: #464f8d;
+	color: white;
+	padding: 12px 20px;
+	border: none;
+	cursor: pointer;
+  }
+  
+  input[type=submit]:hover {
+	background-color: #464f8d
+  }
+  
+  /* Стиль раздела контейнер/контакт */
+
+  
+  /* Создайте два столбца, которые плавают рядом друг с другом */
+  .column {
+    float: left;
+    width: 50%;
+    margin-top: 6px;
+    padding: 20px;
+    }
+  
+  /* Очистить поплавки после столбцов */
+  .row:after {
+	content: "";
+	display: table;
+	clear: both;
+  }
+
+  
